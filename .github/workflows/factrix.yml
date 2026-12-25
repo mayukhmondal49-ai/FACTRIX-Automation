@@ -1,0 +1,16 @@
+
+name: FACTRIX Automation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v4
+
+      - name: Check workflow
+        run: echo "FACTRIX automation is ready!"
+        
